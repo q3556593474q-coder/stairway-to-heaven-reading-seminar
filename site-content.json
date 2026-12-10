@@ -223,6 +223,18 @@
         "Jingcao Wu (Sufe Mentor)",
         "Hongzhi Liu (Sufe Mentor)"
       ]
+    },
+    {
+      "id": "complex-geometry",
+      "title": "Complex Geometry",
+      "cover": {
+        "file": "reading-journal.png",
+        "alt": "A curved concrete stairway rising toward an open skylight",
+        "position": "center 45%"
+      },
+      "textbooks": [],
+      "participants": [],
+      "entries": []
     }
   ],
   "lectureMaterials": [

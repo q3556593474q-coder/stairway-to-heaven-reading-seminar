@@ -74,3 +74,7 @@ On 2026-11-20, Reading Journal and More Information About the Textbooks Used wer
 The desktop navigation uses four equal-width columns with centered labels and matching underline positions. Narrow screens use a balanced two-by-two grid.
 
 `render.mjs` derives a deterministic build revision from the content, generator, CSS, and JavaScript. Every internal page link and the CSS/JavaScript URLs carry `?v=<revision>`; canonical URLs stay clean. This prevents a new page from loading an older cached stylesheet, and makes navigation fetch pages from the same release rather than an older cached menu. When sharing a just-published fix with an existing visitor, use the generated homepage link with its revision to bypass any cached entry page. The revision is also recorded in the `site-build` meta tag.
+
+## Complex Geometry
+
+Added under Seminars at the owner’s request. Uses the shared seminar template with a collapsed Information section (Textbook Used and Participants) and visible History & Progress. Textbooks, participants, and entries are initially empty; add these when supplied. The cover reuses the retained Reading Journal architectural image; this does not restore Reading Journal.
