@@ -16,6 +16,7 @@
   "aboutSections": [
     {
       "id": "about-me",
+      "hidden": true,
       "title": "About Me",
       "paragraphs": [
         "My CV will be updated regularly."
