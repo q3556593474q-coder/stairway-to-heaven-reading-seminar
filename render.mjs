@@ -126,7 +126,8 @@ for (const seminar of content.seminars) {
 }
 for (const collection of lectureMaterials) {
   const heading = 'Information & Introduction';
-  const introduction = paragraphs(collection.introduction) || '<div class="blank-space" aria-hidden="true"></div>';
+  const mentor = collection.mentor ? `<p><strong>Mentor: ${escape(collection.mentor.name)}</strong> — <a href="${escape(collection.mentor.url)}" target="_blank" rel="noopener" aria-label="${escape(collection.mentor.name)} — faculty profile">Faculty profile</a></p>` : '';
+  const introduction = (paragraphs(collection.introduction) + mentor) || '<div class="blank-space" aria-hidden="true"></div>';
   const body = hero(collection.title,collection.cover,'../') + `<div class="paper seminar-paper">${disclosure('information-title',heading,introduction)}${history(collection.entries,'../')}</div>`;
   await mkdir(path.join(output,collection.id),{recursive:true});
   await writeFile(path.join(output,collection.id,'index.html'),layout(collection.id,collection.title,'../',body));

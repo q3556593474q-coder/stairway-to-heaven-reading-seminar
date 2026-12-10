@@ -78,3 +78,5 @@ The desktop navigation uses four equal-width columns with centered labels and ma
 ## Complex Geometry
 
 Added under Seminars at the owner’s request. Uses the shared seminar template with a collapsed Information section (Textbook Used and Participants) and visible History & Progress. Textbooks, participants, and entries are initially empty; add these when supplied. The cover reuses the retained Reading Journal architectural image; this does not restore Reading Journal.
+
+Complex Analysis now contains the owner’s English course introduction and a separate Mentor: Yueyang Wang line with the supplied SUFE faculty profile link. Its notes remain empty. Lecture collections can provide `mentor: { name, url }` to render that link below their introduction.

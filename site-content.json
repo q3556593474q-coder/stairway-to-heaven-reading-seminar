@@ -246,7 +246,8 @@
         "alt": "An upward view of curved concrete walls framing a softly lit circular skylight",
         "position": "center 40%"
       },
-      "introduction": [],
+      "introduction": ["This is a required graduate course at my university that I am taking this semester. It approaches complex analysis from a topological perspective, progressing from covering maps to the Riemann mapping theorem. It also provides preparation for the instructor’s course on Riemann surfaces next semester."],
+      "mentor": { "name": "Yueyang Wang", "url": "https://math.sufe.edu.cn/12/fb/c20711a267003/page.htm" },
       "entries": []
     },
     {
