@@ -240,6 +240,7 @@
   "lectureMaterials": [
     {
       "id": "complex-analysis",
+      "introductionEmphasis": "This is a required graduate course at my university that I am taking this semester.",
       "title": "Complex Analysis",
       "cover": {
         "file": "complex-analysis.png",

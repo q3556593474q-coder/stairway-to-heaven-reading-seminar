@@ -58,8 +58,8 @@ function section(id, title, inner) {
   return `<section class="content-section" aria-labelledby="${id}"><h2 class="section-heading" id="${id}"><span class="section-title-text">${escape(title)}</span></h2>${inner}</section>`;
 }
 
-function paragraphs(items) {
-  return (Array.isArray(items) ? items : [items]).filter(Boolean).map(text => `<p>${escape(text)}</p>`).join('');
+function paragraphs(items, emphasis = '') {
+  return (Array.isArray(items) ? items : [items]).filter(Boolean).map(text => `<p>${emphasis && text.startsWith(emphasis) ? `<strong>${escape(emphasis)}</strong>${escape(text.slice(emphasis.length))}` : escape(text)}</p>`).join('');
 }
 
 function disclosure(id, title, inner, bodyClass = '') {
@@ -127,7 +127,7 @@ for (const seminar of content.seminars) {
 for (const collection of lectureMaterials) {
   const heading = 'Information & Introduction';
   const mentor = collection.mentor ? `<p><strong>Mentor: ${escape(collection.mentor.name)}</strong> — <a href="${escape(collection.mentor.url)}" target="_blank" rel="noopener" aria-label="${escape(collection.mentor.name)} — faculty profile">Faculty profile</a></p>` : '';
-  const introduction = (paragraphs(collection.introduction) + mentor) || '<div class="blank-space" aria-hidden="true"></div>';
+  const introduction = (paragraphs(collection.introduction, collection.introductionEmphasis) + mentor) || '<div class="blank-space" aria-hidden="true"></div>';
   const body = hero(collection.title,collection.cover,'../') + `<div class="paper seminar-paper">${disclosure('information-title',heading,introduction)}${history(collection.entries,'../')}</div>`;
   await mkdir(path.join(output,collection.id),{recursive:true});
   await writeFile(path.join(output,collection.id,'index.html'),layout(collection.id,collection.title,'../',body));
