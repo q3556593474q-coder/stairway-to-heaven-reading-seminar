@@ -18,7 +18,7 @@ To preview locally, serve `dist/` with any static web server. There are no runti
 
 ## Content updates
 
-Edit `site-content.json`, then run `node render.mjs`. This regenerates all seven HTML pages. `recentUpdateIds` explicitly selects which real entries appear under Recent Updates; it currently contains only `obstruction-theory-2026-11-16`, as requested. Removing this field restores automatic listing of the latest eight non-sample entries; an empty array hides all updates.
+Edit `site-content.json`, then run `node render.mjs`. This regenerates all active HTML pages. `recentUpdateIds` explicitly selects which real entries appear under Recent Updates; it currently contains only `obstruction-theory-2026-11-16`, as requested. Removing this field restores automatic listing of the latest eight non-sample entries; an empty array hides all updates.
 
 - Put PDFs in `dist/assets/notes/`, using stable English filenames.
 - Add an entry to the relevant collection's `entries` array (`seminars` or `lectureMaterials`): `id`, `date` (YYYY-MM-DD), `speaker`, `title`, `abstract`, `pdf`, and optional `pdfLabel`.
@@ -63,7 +63,7 @@ This seminar uses `textbooks` and `participants` arrays; participants are listed
 
 ## Lecture Materials
 
-Lecture Materials contains Complex Analysis, Basic Topology, and Classical Differential Geometry. Each has an initially collapsed Information & Introduction section and an always-visible History & Progress section; all three collections are currently empty. Fill each collection’s `introduction` array with paragraphs and its `entries` array with PDFs and notes as needed.
+Lecture Materials currently displays only Complex Analysis. Basic Topology and Classical Differential Geometry are temporarily hidden at the owner's request (2026-12-10). Their source content and covers are retained; remove `hidden: true` from the relevant entries and render only when restoration is requested. Hidden collections are excluded from navigation, generated pages, recent updates, and the sitemap. Each has an initially collapsed Information & Introduction section and an always-visible History & Progress section; all three collections are currently empty. Fill each collection’s `introduction` array with paragraphs and its `entries` array with PDFs and notes as needed.
 
 Classical Differential Geometry reuses the former Differentiable Manifolds cover (`manifolds.jpg`), retaining the established architectural style. Its Information & Introduction and History & Progress are ready for future materials.
 

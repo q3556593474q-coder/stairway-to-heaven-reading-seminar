@@ -239,6 +239,7 @@
     },
     {
       "id": "basic-topology",
+      "hidden": true,
       "title": "Basic Topology",
       "cover": {
         "file": "basic-topology.png",
@@ -250,6 +251,7 @@
     },
     {
       "id": "classical-differential-geometry",
+      "hidden": true,
       "title": "Classical Differential Geometry",
       "cover": { "file": "manifolds.jpg", "alt": "A flowing white architectural surface beneath a blue sky", "position": "center 55%" },
       "introduction": [],

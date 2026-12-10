@@ -1,4 +1,4 @@
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
@@ -6,6 +6,11 @@ import { createHash } from 'node:crypto';
 const root = path.dirname(fileURLToPath(import.meta.url));
 const content = JSON.parse(await readFile(path.join(root, 'site-content.json'), 'utf8'));
 const output = path.join(root, 'dist');
+const lectureMaterials = content.lectureMaterials.filter(item => !item.hidden);
+// Remove previously generated pages for temporarily hidden collections.
+for (const item of content.lectureMaterials.filter(item => item.hidden)) {
+  await rm(path.join(output, item.id, 'index.html'), { force: true });
+}
 // Every page and its assets use one stable revision, so cached HTML and CSS
 // from different deployments cannot be mixed during internal navigation.
 const revisionSources = await Promise.all([
@@ -36,7 +41,7 @@ function header(page, prefix) {
   <nav class="navigation" aria-label="Main navigation"><div class="nav-inner">
     <a class="nav-top-link nav-home" href="${pageHref(prefix)}"${page === 'home' ? ' aria-current="page"' : ''}>Homepage</a>
     ${dropdown('Seminars', 'seminars', content.seminars, page, prefix)}
-    ${dropdown('Lecture Materials', 'lecture-materials', content.lectureMaterials, page, prefix)}
+    ${dropdown('Lecture Materials', 'lecture-materials', lectureMaterials, page, prefix)}
     <a class="nav-top-link nav-more" href="${pageHref(prefix, 'about/index.html')}"${page === 'about' ? ' aria-current="page"' : ''}>More Information</a>
   </div></nav>`;
 }
@@ -109,7 +114,7 @@ function layout(page, title, prefix, body) {
 }
 
 await mkdir(output, {recursive:true});
-const collections = [...content.seminars, ...content.lectureMaterials];
+const collections = [...content.seminars, ...lectureMaterials];
 const recent = collections.flatMap(collection => collection.entries.filter(item => !item.sample && (!content.recentUpdateIds || content.recentUpdateIds.includes(item.id))).map(item => ({...item, seminar:collection.id}))).sort((a,b) => b.date.localeCompare(a.date)).slice(0,8);
 const updateContent = recent.length ? `<ul class="updates-list">${recent.map(item => `<li><time datetime="${item.date}">${dateLabel(item.date)}</time><a href="${escape(pageHref('', `${item.seminar}/index.html`))}#${escape(item.id)}">${escape(item.title)}</a></li>`).join('')}</ul>` : '<div class="blank-space" aria-hidden="true"></div>';
 const home = hero('Reading Seminars', content.homeCover, '', content.author) + `<div class="paper">${disclosure('introduction-title', 'Introduction of the program', paragraphs(content.introduction))}${section('updates-title','Recent Updates',updateContent)}</div>`;
@@ -119,7 +124,7 @@ for (const seminar of content.seminars) {
   await mkdir(path.join(output,seminar.id),{recursive:true});
   await writeFile(path.join(output,seminar.id,'index.html'),layout(seminar.id,seminar.title,'../',body));
 }
-for (const collection of content.lectureMaterials) {
+for (const collection of lectureMaterials) {
   const heading = 'Information & Introduction';
   const introduction = paragraphs(collection.introduction) || '<div class="blank-space" aria-hidden="true"></div>';
   const body = hero(collection.title,collection.cover,'../') + `<div class="paper seminar-paper">${disclosure('information-title',heading,introduction)}${history(collection.entries,'../')}</div>`;
