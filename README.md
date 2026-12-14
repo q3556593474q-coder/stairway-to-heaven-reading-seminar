@@ -18,7 +18,7 @@ To preview locally, serve `dist/` with any static web server. There are no runti
 
 ## Content updates
 
-Edit `site-content.json`, then run `node render.mjs`. This regenerates all active HTML pages. `recentUpdateIds` explicitly selects which real entries appear under Recent Updates; it currently contains only `obstruction-theory-2026-11-16`, as requested. Removing this field restores automatic listing of the latest eight non-sample entries; an empty array hides all updates.
+Edit `site-content.json`, then run `node render.mjs`. This regenerates all active HTML pages. `recentUpdateIds` explicitly selects which real entries appear under Recent Updates; it currently features the December 7 Complex Geometry note. Removing this field restores automatic listing of the latest eight non-sample entries; an empty array hides all updates.
 
 - Put PDFs in `dist/assets/notes/`, using stable English filenames.
 - Add an entry to the relevant collection's `entries` array (`seminars` or `lectureMaterials`): `id`, `date` (YYYY-MM-DD), `speaker`, `title`, `abstract`, `pdf`, and optional `pdfLabel`.
@@ -57,7 +57,7 @@ Textbooks were verified against primary sources: Allen Hatcher’s [Algebraic To
 
 ## Riemannian Geometry reading seminar
 
-The Riemannian Geometry title retains its existing `riemann-geometry/` URL. Its nine entries follow the owner's chronological order: September 25, October 9, October 14, October 19, October 27, November 2, November 5, November 13, and November 19, 2026. Geometry of submanifolds and Hodge theory and Lie Theory follow the two supplements. Only the supplements are attributed to `B`. All other entries use `Y-B`. Titles follow the owner’s wording and abstracts are copied from the first-page Abstract sections with line-wrap hyphenation removed. PDFs are preserved byte-for-byte and each entry displays one PDF link. These entries remain in the seminar history; the homepage now features only Obstruction Theory from Algebraic Topology.
+The Riemannian Geometry title retains its existing `riemann-geometry/` URL. Its nine entries follow the owner's chronological order: September 25, October 9, October 14, October 19, October 27, November 2, November 5, November 13, and November 19, 2026. Geometry of submanifolds and Hodge theory and Lie Theory follow the two supplements. Only the supplements are attributed to `B`. All other entries use `Y-B`. Titles follow the owner’s wording and abstracts are copied from the first-page Abstract sections with line-wrap hyphenation removed. PDFs are preserved byte-for-byte and each entry displays one PDF link. These entries remain in the seminar history.
 
 This seminar uses `textbooks` and `participants` arrays; participants are listed without Mentor/Student roles. The English translation used for Wu's title is *An Introduction to Riemannian Geometry*. Bibliographic checks: [Higher Education Press](https://academic.hep.com.cn/im/CN/book/978-7-04-040458-6) and [do Carmo's publisher](https://link.springer.com/book/9780817634902).
 
