@@ -34,3 +34,5 @@ The following fictional architectural scenes were generated with the built-in im
 On 2026-11-18, the former Differentiable Manifolds cover (`manifolds.jpg`) was reused for Classical Differential Geometry when the standalone manifolds section was removed. Its original source and license remain unchanged.
 
 The Complex Geometry seminar reuses the retained generated `reading-journal.png` cover. Reading Journal remains removed.
+
+The Winter School on Geometric Analysis page reuses the retained `manifolds.jpg` photograph; its original source and license above remain unchanged.

@@ -80,3 +80,7 @@ The desktop navigation uses four equal-width columns with centered labels and ma
 Added under Seminars at the owner’s request. Uses the shared seminar template with a collapsed Information section (Textbook Used and Participants) and visible History & Progress. Textbooks, participants, and entries are initially empty; add these when supplied. The cover reuses the retained Reading Journal architectural image; this does not restore Reading Journal.
 
 Complex Analysis now contains the owner’s English course introduction and a separate Mentor: Yueyang Wang line with the supplied SUFE faculty profile link. Its notes remain empty. Lecture collections can provide `mentor: { name, url }` to render that link below their introduction.
+
+## Winter School on Geometric Analysis
+
+Lecture Materials includes this full-title winter school page, with Introduction and an empty History & Progress for later notes. The introduction gives December 14–21, 2026, VIASM’s full English name, the purpose of collecting the owner’s notes, and the official event link: https://viasm.edu.vn/hdkh/wsgeometric2026 . The menu uses its existing wrapping and font size. The cover reuses the retained manifolds.jpg asset; hidden courses remain hidden. Lecture collections may customize `introductionHeading` and provide `informationLink: { label, url }`.

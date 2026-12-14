@@ -252,6 +252,24 @@
       "entries": []
     },
     {
+      "id": "winter-school-geometric-analysis",
+      "title": "Winter School on Geometric Analysis",
+      "cover": {
+        "file": "manifolds.jpg",
+        "alt": "A flowing white architectural surface beneath a blue sky",
+        "position": "center 55%"
+      },
+      "introductionHeading": "Introduction",
+      "introduction": [
+        "The Winter School and Workshop on Geometric Analysis takes place at the Vietnam Institute for Advanced Study in Mathematics (VIASM) from December 14 to 21, 2026. This section will collect my personal notes from the school."
+      ],
+      "informationLink": {
+        "label": "Winter school details",
+        "url": "https://viasm.edu.vn/hdkh/wsgeometric2026"
+      },
+      "entries": []
+    },
+    {
       "id": "basic-topology",
       "hidden": true,
       "title": "Basic Topology",
