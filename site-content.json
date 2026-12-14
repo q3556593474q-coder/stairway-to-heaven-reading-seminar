@@ -120,6 +120,16 @@
           "pdf": "2026-11-16-obstruction-theory.pdf",
           "pdfLabel": "Notes (PDF)",
           "showDownload": false
+        },
+        {
+          "id": "kunneth-formula-and-sheaf-cohomology-2026-11-24",
+          "date": "2026-11-24",
+          "speaker": "Y-B",
+          "title": "Künneth formula and sheaf cohomology",
+          "abstract": "Künneth formula; graded tensor products; Lefschetz fixed points; H-spaces; presheaves and sheaves; sheaf cohomology; the Bockstein homomorphism and Wu classes.",
+          "pdf": "2026-11-24-kunneth-formula-and-sheaf-cohomology.pdf",
+          "pdfLabel": "Notes (PDF)",
+          "showDownload": false
         }
       ],
       "textbooks": [
@@ -211,6 +221,26 @@
           "pdf": "2026-11-05-riemannian-supplement-2.pdf",
           "pdfLabel": "Notes (PDF)",
           "showDownload": false
+        },
+        {
+          "id": "geometry-of-submanifolds-and-hodge-theory-2026-11-13",
+          "date": "2026-11-13",
+          "speaker": "Y-B",
+          "title": "Geometry of submanifolds and Hodge theory",
+          "abstract": "Geometry of submanifolds; the second fundamental form and shape operator; Gauss and Codazzi equations; minimal submanifolds; volume forms and the Hodge star; harmonic forms and Hodge decomposition; Poincaré duality; the index form.",
+          "pdf": "2026-11-13-geometry-of-submanifolds-and-hodge-theory.pdf",
+          "pdfLabel": "Notes (PDF)",
+          "showDownload": false
+        },
+        {
+          "id": "lie-theory-2026-11-19",
+          "date": "2026-11-19",
+          "speaker": "Y-B",
+          "title": "Lie Theory",
+          "abstract": "Lie groups and Lie algebras; adjoint representations; exponential maps; bi-invariant metrics and curvature; group actions; principal bundles and connections; equivariant cohomology.",
+          "pdf": "2026-11-19-lie-theory.pdf",
+          "pdfLabel": "Notes (PDF)",
+          "showDownload": false
         }
       ],
       "textbooks": [
@@ -234,7 +264,18 @@
       },
       "textbooks": [],
       "participants": [],
-      "entries": []
+      "entries": [
+        {
+          "id": "dolbeault-sheaf-theory-cech-cohomology-2026-12-07",
+          "date": "2026-12-07",
+          "speaker": "Y-B",
+          "title": "Introduction To Dolbeault complex, Sheaf theory and Čech cohomology",
+          "abstract": "Complex analysis of several variables; complex manifolds; differential forms and the Dolbeault complex; sheaves and resolutions; Mittag–Leffler problems; Čech cohomology; divisors and the exponential sequence.",
+          "pdf": "2026-12-07-dolbeault-sheaf-theory-cech-cohomology.pdf",
+          "pdfLabel": "Notes (PDF)",
+          "showDownload": false
+        }
+      ]
     }
   ],
   "lectureMaterials": [

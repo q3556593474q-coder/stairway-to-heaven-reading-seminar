@@ -51,13 +51,13 @@ Before each publication, regenerate pages and check the affected links and image
 
 ## Algebraic Topology reading seminar
 
-Seven entries follow the owner’s supplied order: Homology 1 (September 22), Homology 2 (September 29), Homotopy 1 (October 16), Homotopy 2 (October 21), Vector Bundles and Characteristic Classes 1 (November 5), Vector Bundles and Characteristic Classes 2 (November 10), and Obstruction Theory (November 16), all in 2026 and attributed to `Y-B`. Each contains its PDF’s original abstract and one Notes (PDF) link. Participants are LingYu Yu, Hanzhen Bao, Jingcao Wu (Sufe Mentor), and Hongzhi Liu (Sufe Mentor); the same list is used for Riemannian Geometry.
+Eight entries follow the owner’s supplied order: Homology 1 (September 22), Homology 2 (September 29), Homotopy 1 (October 16), Homotopy 2 (October 21), Vector Bundles and Characteristic Classes 1 (November 5), Vector Bundles and Characteristic Classes 2 (November 10), Obstruction Theory (November 16), and Künneth formula and sheaf cohomology (November 24), all in 2026 and attributed to `Y-B`. Each contains its PDF’s original abstract and one Notes (PDF) link. Participants are LingYu Yu, Hanzhen Bao, Jingcao Wu (Sufe Mentor), and Hongzhi Liu (Sufe Mentor); the same list is used for Riemannian Geometry.
 
 Textbooks were verified against primary sources: Allen Hatcher’s [Algebraic Topology](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html), and John Milnor and James D. Stasheff’s [Characteristic Classes](https://press.princeton.edu/books/paperback/9780691081229/characteristic-classes).
 
 ## Riemannian Geometry reading seminar
 
-The Riemannian Geometry title retains its existing `riemann-geometry/` URL. Its seven entries follow the owner's chronological order: September 25, October 9, October 14, October 19, October 27, November 2, and November 5, 2026. The first five are attributed to `Y-B`, and Supplement 1 and Supplement 2 to `B`. Titles follow the source filenames; abstracts are copied from the first-page Abstract sections with line-wrap hyphenation removed. PDFs are preserved byte-for-byte and each entry displays one PDF link. These entries remain in the seminar history; the homepage now features only Obstruction Theory from Algebraic Topology.
+The Riemannian Geometry title retains its existing `riemann-geometry/` URL. Its nine entries follow the owner's chronological order: September 25, October 9, October 14, October 19, October 27, November 2, November 5, November 13, and November 19, 2026. Geometry of submanifolds and Hodge theory and Lie Theory follow the two supplements. Only the supplements are attributed to `B`. All other entries use `Y-B`. Titles follow the owner’s wording and abstracts are copied from the first-page Abstract sections with line-wrap hyphenation removed. PDFs are preserved byte-for-byte and each entry displays one PDF link. These entries remain in the seminar history; the homepage now features only Obstruction Theory from Algebraic Topology.
 
 This seminar uses `textbooks` and `participants` arrays; participants are listed without Mentor/Student roles. The English translation used for Wu's title is *An Introduction to Riemannian Geometry*. Bibliographic checks: [Higher Education Press](https://academic.hep.com.cn/im/CN/book/978-7-04-040458-6) and [do Carmo's publisher](https://link.springer.com/book/9780817634902).
 
@@ -77,7 +77,7 @@ The desktop navigation uses four equal-width columns with centered labels and ma
 
 ## Complex Geometry
 
-Added under Seminars at the owner’s request. Uses the shared seminar template with a collapsed Information section (Textbook Used and Participants) and visible History & Progress. Textbooks, participants, and entries are initially empty; add these when supplied. The cover reuses the retained Reading Journal architectural image; this does not restore Reading Journal.
+Added under Seminars at the owner’s request. Uses the shared seminar template with a collapsed Information section (Textbook Used and Participants) and visible History & Progress. The first entry is Introduction To Dolbeault complex, Sheaf theory and Čech cohomology (December 7, 2026), attributed to `Y-B`. Textbooks and participants remain blank. The cover reuses the retained Reading Journal architectural image; this does not restore Reading Journal.
 
 Complex Analysis now contains the owner’s English course introduction and a separate Mentor: Yueyang Wang line with the supplied SUFE faculty profile link. Its notes remain empty. Lecture collections can provide `mentor: { name, url }` to render that link below their introduction.
 
