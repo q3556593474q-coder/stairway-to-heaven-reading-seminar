@@ -223,6 +223,16 @@
           "showDownload": false
         },
         {
+          "id": "geodesics-jacobi-fields-2026-11-11",
+          "date": "2026-11-11",
+          "speaker": "Y-B",
+          "title": "geodesics, Jacobi fields, variations and some thm.s",
+          "abstract": "Covariant derivatives and Bianchi identities; examples; Bochner formulas; geodesics and Hopf–Rinow; Cartan–Hadamard and Jacobi fields; length and energy variations; Bonnet–Myers and Cheng’s theorem.",
+          "pdf": "2026-11-11-geodesics-jacobi-fields.pdf",
+          "pdfLabel": "Notes (PDF)",
+          "showDownload": false
+        },
+        {
           "id": "geometry-of-submanifolds-and-hodge-theory-2026-11-13",
           "date": "2026-11-13",
           "speaker": "Y-B",
