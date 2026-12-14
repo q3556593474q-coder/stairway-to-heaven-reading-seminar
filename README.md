@@ -84,3 +84,5 @@ Complex Analysis now contains the owner’s English course introduction and a se
 ## Winter School on Geometric Analysis
 
 Lecture Materials includes this full-title winter school page, with Introduction and an empty History & Progress for later notes. The introduction gives December 14–21, 2026, VIASM’s full English name, the purpose of collecting the owner’s notes, and the official event link: https://viasm.edu.vn/hdkh/wsgeometric2026 . The menu uses its existing wrapping and font size. The cover reuses the retained manifolds.jpg asset; hidden courses remain hidden. Lecture collections may customize `introductionHeading` and provide `informationLink: { label, url }`.
+
+Winter school notes begin with Day1 Lecture (December 14, 2026), attributed to B for the owner’s individual notes. The supplied PDF is preserved byte-for-byte; the entry uses its Abstract, with wrapped words rejoined, and a single Notes (PDF) link. Recent Updates remains unchanged.

@@ -267,7 +267,18 @@
         "label": "Winter school details",
         "url": "https://viasm.edu.vn/hdkh/wsgeometric2026"
       },
-      "entries": []
+      "entries": [
+        {
+          "id": "day1-lecture-2026-12-14",
+          "date": "2026-12-14",
+          "speaker": "B",
+          "title": "Day1 Lecture",
+          "abstract": "Absolute continuity and weak derivatives; approximation and convolution; differentiating convolutions; absolute continuity on lines; curves and p-modulus; upper gradients and metric curves; Newtonian spaces, maximal functions and Poincaré inequalities.",
+          "pdf": "2026-12-14-winter-school-day1-lecture.pdf",
+          "pdfLabel": "Notes (PDF)",
+          "showDownload": false
+        }
+      ]
     },
     {
       "id": "basic-topology",
