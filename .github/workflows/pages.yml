@@ -31,6 +31,9 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      # Pages can query the artifact before GitHub has indexed the upload.
+      - name: Allow time for the Pages artifact to become visible
+        run: sleep 15
       - name: Publish website
         id: deployment
         uses: actions/deploy-pages@v5
